@@ -1,3 +1,3 @@
 # Vault Backend
 
-Repository moved to Codeberg: <https://codeberg.org/gherynos/vault-backend>
+Repository moved: <https://gherynos.com/vault-backend/vault-backend>
